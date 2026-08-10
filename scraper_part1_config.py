@@ -71,8 +71,8 @@ except ImportError:
 MULTIPORT_ISP_CONFIG = {
     "enabled": True,
     "host": "isp.oxylabs.io",
-    "username": "genesis123445_7wvaU",
-    "password": "Harikrishna619+",
+    "username": "USERNAME",
+    "password": "PASSWORD",
     "username_prefix": "user",
     "ports": [8001, 8002, 8003, 8004, 8005, 8006, 8007, 8008, 8009, 8010],
     # Base local port for the pure-Python CONNECT relay proxy (same method as
